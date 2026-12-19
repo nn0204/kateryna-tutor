@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nn0204.github.io/kateryna-tutor/sitemap.xml
