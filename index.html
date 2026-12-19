@@ -4,7 +4,7 @@
 <!--
   ЧЕРНЕТКА сайту-візитки для Катерини (lebedenko_kateryna).
   Тексти взято з її постів в Instagram і Threads. Перед публікацією підтвердити з нею:
-  1. Ціна 350 грн за заняття (пост у Threads від серпня 2026).
+  1. Ціна 500 грн за урок: так вона написала в Direct 19.12.2026 (у Threads у серпні було 350 грн). Підтвердити, що це ціна за одне заняття.
   2. Контакти підтверджені нею в Direct: телефон 050 840 85 47 (Telegram, WhatsApp), Instagram.
   3. Місто або «лише онлайн». У дописах стоїть геотег Дніпро.
   4. Фото Катерини взято з її публічного профілю Threads (аватар). Вона дозволила брати фото з профілю. Для кращої якості взяти оригінали. Фото дітей без згоди батьків не ставити.
@@ -17,7 +17,7 @@
 <meta name="page-type" content="service">
 <meta name="site-kind" content="other">
 <meta name="theme-color" content="#FFFBF0">
-<meta name="description" content="Репетитор початкових класів онлайн: підготовка до школи, англійська мова для 1–4 класів, надолуження освітніх втрат. Вчитель з досвідом 12 років. 350 грн за заняття.">
+<meta name="description" content="Репетитор початкових класів онлайн: підготовка до школи, англійська мова для 1–4 класів, надолуження освітніх втрат. Вчитель з досвідом 12 років. 500 грн за заняття.">
 <meta name="keywords" content="репетитор початкових класів онлайн, репетитор 1-4 клас, підготовка до школи онлайн, англійська мова для дітей онлайн, англійська для початкової школи, вчитель початкових класів, надолуження освітніх втрат, репетитор з математики 1-4 клас, репетитор з української мови, навчання читання дошкільнят, репетитор Дніпро, репетитор Україна">
 <meta name="author" content="Катерина">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nn0204.github.io/kateryna-tutor/og-image.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Катерина, репетитор початкових класів","description":"Підготовка до школи, репетиторство 1–4 класів і англійська мова онлайн. Вчитель початкових класів з досвідом 12 років.","url":"https://nn0204.github.io/kateryna-tutor/","image":"https://nn0204.github.io/kateryna-tutor/og-image.jpg","telephone":"+380508408547","priceRange":"350 UAH за заняття","inLanguage":"uk","areaServed":{"@type":"Country","name":"Україна"},"knowsAbout":["підготовка до школи","англійська мова для дітей","математика 1–4 клас","українська мова та читання"],"sameAs":["https://www.instagram.com/lebedenko_kateryna/","https://www.threads.com/@lebedenko_kateryna"],"makesOffer":{"@type":"Offer","name":"Онлайн-заняття, 35–45 хвилин","price":"350","priceCurrency":"UAH"}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Катерина, репетитор початкових класів","description":"Підготовка до школи, репетиторство 1–4 класів і англійська мова онлайн. Вчитель початкових класів з досвідом 12 років.","url":"https://nn0204.github.io/kateryna-tutor/","image":"https://nn0204.github.io/kateryna-tutor/og-image.jpg","telephone":"+380508408547","priceRange":"500 UAH за заняття","inLanguage":"uk","areaServed":{"@type":"Country","name":"Україна"},"knowsAbout":["підготовка до школи","англійська мова для дітей","математика 1–4 клас","українська мова та читання"],"sameAs":["https://www.instagram.com/lebedenko_kateryna/","https://www.threads.com/@lebedenko_kateryna"],"makesOffer":{"@type":"Offer","name":"Онлайн-заняття, 35–45 хвилин","price":"500","priceCurrency":"UAH"}}
 </script>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -86,7 +86,7 @@ h1,h2,h3{line-height:1.1;font-weight:900;letter-spacing:-.02em}
 /* Header */
 .site-header{position:sticky;top:0;z-index:30;background:rgba(255,251,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--header)}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
 .brand-mark{width:42px;height:42px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-weight:900;font-size:22px}
 .brand-text{display:grid;line-height:1.15}
 .brand-text strong{font-size:19px;font-weight:900}
@@ -173,7 +173,9 @@ html.js .hl.in{background-size:100% 100%;color:var(--ink)}
 /* Contact */
 .contact{background:var(--yellow)}
 .contact .section-head p{color:var(--ink)}
-.contact-links{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px;font-weight:800}
+.contact-links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:28px;font-weight:800}
+.contact-links .ul{display:inline-flex;align-items:center;min-height:44px}
+.contact-links .ul::after{bottom:9px}
 .ul{position:relative;text-decoration:none;padding-bottom:3px}
 .ul::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
 .ul:hover::after{transform:scaleX(1)}
@@ -181,10 +183,11 @@ html.js .hl.in{background-size:100% 100%;color:var(--ink)}
 /* Footer */
 footer{padding:28px 0;font-size:15px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
-footer a{font-weight:800;color:var(--ink)}
+footer a{font-weight:800;color:var(--ink);display:inline-block;padding:11px 0}
 
 /* Tablet and phone */
 @media (max-width:900px){
+  .site-header{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--paper)}
   .menu-btn{display:inline-flex}
   .nav{display:none}
   .nav.open{display:flex;position:fixed;inset:var(--header) 0 0 0;z-index:25;flex-direction:column;align-items:stretch;gap:4px;padding:24px;background:var(--paper)}
@@ -253,7 +256,7 @@ footer a{font-weight:800;color:var(--ink)}
         <div class="facts">
           <div><strong>12 років</strong><span>досвіду</span></div>
           <div><strong>35–45 хв</strong><span>одне заняття</span></div>
-          <div><strong>350 грн</strong><span>за заняття</span></div>
+          <div><strong>500 грн</strong><span>за заняття</span></div>
         </div>
       </div>
 
@@ -358,7 +361,7 @@ footer a{font-weight:800;color:var(--ink)}
         </dl>
       </div>
       <div class="price-card">
-        <span class="price">350 грн</span>
+        <span class="price">500 грн</span>
         <span class="price-note">за одне заняття</span>
         <p>Запис на перший урок відбувається в повідомленнях або за телефоном.</p>
         <a class="btn btn-primary" href="#zapys">Записатися на перший урок</a>
@@ -409,7 +412,6 @@ footer a{font-weight:800;color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> Катерина. Підготовка до школи, репетиторство та англійська мова онлайн.</span>
-    <span>Сайт створено в <a class="ul" href="mailto:kit.lite.nik@gmail.com">KitLite</a></span>
   </div>
 </footer>
 
