@@ -161,6 +161,14 @@ html.js .hl.in{background-size:100% 100%;color:var(--ink)}
 .price-card p{margin-top:18px;color:var(--muted)}
 .price-card .btn{margin-top:28px}
 
+/* Gallery (placeholders until photos are approved) */
+.gallery h2{margin-bottom:32px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.shot{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-radius:var(--radius-lg);background:var(--sky-soft);color:var(--muted);font-weight:700;font-size:17px;text-align:center;padding:24px}
+.shot:nth-child(2){background:var(--mint-soft)}
+.shot:nth-child(3){background:var(--yellow-soft)}
+.shot svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
 /* Review */
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .review h2{margin-bottom:32px}
@@ -196,7 +204,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 footer a{font-weight:800;color:var(--ink);display:inline-block;padding:11px 0}
 
 /* Tablet and phone */
-@media (max-width:900px){
+@media (max-width:1040px){
   .site-header{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--paper)}
   .menu-btn{display:inline-flex}
   .nav{display:none}
@@ -210,6 +218,7 @@ footer a{font-weight:800;color:var(--ink);display:inline-block;padding:11px 0}
   .cards{grid-template-columns:1fr}
   .values{grid-template-columns:1fr;margin-top:40px}
   .quotes{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
   .about-panel{min-height:280px}
 }
 @media (max-width:560px){
@@ -248,6 +257,7 @@ footer a{font-weight:800;color:var(--ink);display:inline-block;padding:11px 0}
       <a class="nl" href="#pidkhid">Підхід</a>
       <a class="nl" href="#tsina">Ціна</a>
       <a class="nl" href="#vidhuk">Відгуки</a>
+      <a class="nl" href="#halereya">Галерея</a>
       <a class="nl" href="#pro-mene">Про мене</a>
       <a class="btn btn-primary btn-sm" href="#zapys">Записатися</a>
     </nav>
@@ -397,6 +407,17 @@ footer a{font-weight:800;color:var(--ink);display:inline-block;padding:11px 0}
           <p>«Дякуємо за Вашу працю.»</p>
           <footer>Батьки</footer>
         </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="halereya">
+    <div class="wrap gallery">
+      <h2>Заняття у фото</h2>
+      <div class="shots">
+        <div class="shot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 3-3 4 4"/></svg><span>Фото з'явиться тут</span></div>
+        <div class="shot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 3-3 4 4"/></svg><span>Фото з'явиться тут</span></div>
+        <div class="shot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 3-3 4 4"/></svg><span>Фото з'явиться тут</span></div>
       </div>
     </div>
   </section>
